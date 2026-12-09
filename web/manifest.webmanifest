@@ -1,0 +1,14 @@
+{
+  "name": "沙漏单词网页版",
+  "short_name": "沙漏单词网页",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "lang": "zh-CN",
+  "display": "standalone",
+  "theme_color": "#f7f6ef",
+  "background_color": "#f7f6ef",
+  "icons": [
+    {"src":"./icon.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  ]
+}
