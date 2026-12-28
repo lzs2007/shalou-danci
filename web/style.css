@@ -185,6 +185,9 @@ small, .caption { color: var(--muted); font-size: .83rem; }
 .button.apricot { background: var(--apricot); }
 .button.icon { width: 45px; padding-inline: 8px; }
 .meter-grid, .practice-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 13px; }
+.review-flow { display: flex; align-items: center; gap: 9px; margin-top: 12px; font-size: .88rem; color: var(--muted); }
+.review-flow select { min-height: 40px; min-width: 0; background: var(--surface); color: var(--ink);
+  border: 1px solid var(--line); border-radius: 10px; padding: 5px 9px; }
 .card {
   border: 1px solid var(--line);
   border-radius: 18px;
@@ -248,6 +251,7 @@ small, .caption { color: var(--muted); font-size: .83rem; }
 .study-card { margin-bottom: 12px; }
 .study-card .part { margin-top: 9px; }
 .study-word { font: normal clamp(2.15rem, 6vw, 3.7rem)/1.12 var(--serif); overflow-wrap: anywhere; }
+.word-title .study-word { flex: 1; min-width: 0; }
 .study-card .meaning { margin-top: 13px; font-size: 1.12rem; }
 .study-card .caption + .word-title { margin-top: 9px; }
 .word-title .button { flex: 0 0 45px; }
@@ -260,10 +264,28 @@ small, .caption { color: var(--muted); font-size: .83rem; }
   margin-top: 6px;
   justify-content: space-between;
 }
-.variant > span { font-weight: 600; overflow-wrap: anywhere; }
+.variant > span { min-width: 0; font-weight: 600; overflow-wrap: anywhere; }
 .variant > span:first-letter { font-size: 1.1em; }
 .study-actions { display: flex; gap: 8px; flex-wrap: wrap; }
 .study-actions > .button { flex: 1 1 110px; }
+.flash-card { min-height: 150px; padding: clamp(20px, 4vw, 36px); }
+.flash-card[data-reveal-card] { cursor: pointer; display: grid; align-content: center; }
+.flash-prompt { font-size: clamp(1.3rem, 5vw, 2rem); line-height: 1.55; overflow-wrap: anywhere; }
+.flash-listen { display: grid; place-items: center; }
+.flash-listen .button { min-height: 49px; }
+.word-stress { color: var(--forest); background: var(--lime); border-radius: .13em; }
+.check-option { display: inline-flex; align-items: center; gap: 8px; min-height: 36px; }
+.check-option input { accent-color: var(--green); width: 17px; height: 17px; margin: 0; }
+.recap-list li { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 11px 4px; }
+.recap-list li > span:first-child { display: grid; gap: 4px; min-width: 0; overflow-wrap: anywhere; }
+.recap-list b { font: normal 1.24rem/1.2 var(--serif); }
+.flash-dock { margin-top: 18px; }
+.flash-buttons { display: flex; gap: 9px; }
+.flash-buttons > .button { flex: 1 1 0; min-width: 0; min-height: 48px; }
+.flash-shortcuts { margin-top: 11px; color: var(--muted); font-size: .8rem; }
+.flash-shortcuts summary { width: fit-content; cursor: pointer; }
+.flash-shortcuts span { display: block; margin-top: 8px; line-height: 1.7; }
+.flash-shortcuts kbd { padding: 1px 4px; border: 1px solid var(--line); border-radius: 4px; }
 .case-list { display: grid; gap: 8px; }
 .case-rule { padding: 11px 13px; border-radius: 12px; background: var(--sage); }
 .case-example { font: normal 1.55rem/1.35 var(--serif); margin-top: 10px; }
@@ -342,6 +364,24 @@ dialog select { min-height: 39px; border-radius: 8px; border: 1px solid var(--li
   .meter-grid, .practice-grid { gap: 8px; }
   .practice-grid .action-card { padding: 12px 9px; min-height: 105px; }
   .toast { bottom: calc(65px + env(safe-area-inset-bottom)); }
+  .flash-active .navigation { display: none; }
+  .flash-active #app { padding-bottom: calc(106px + env(safe-area-inset-bottom)); }
+  .flash-active .toast { bottom: calc(82px + env(safe-area-inset-bottom)); }
+  .flash-card { min-height: 135px; }
+  .flash-shortcuts { display: none; }
+  .flash-dock {
+    position: fixed;
+    inset: auto 0 0;
+    z-index: 4;
+    margin: 0;
+    padding: 11px max(14px, env(safe-area-inset-right)) max(12px, env(safe-area-inset-bottom))
+      max(14px, env(safe-area-inset-left));
+    background: var(--paper);
+    border-top: 1px solid var(--line);
+  }
+  .flash-buttons { gap: 8px; }
+  .flash-buttons > .button { padding-inline: 6px; min-height: 49px; }
+  .flash-buttons > .button { touch-action: manipulation; }
 }
 @media (max-width: 360px) {
   .brand strong { font-size: 1.02rem; }
@@ -353,3 +393,18 @@ dialog select { min-height: 39px; border-radius: 8px; border: 1px solid var(--li
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; }
 }
+
+.test-link {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 16px;
+  margin-top: 12px;
+  color: var(--forest);
+  text-align: left;
+}
+.test-link span { font-size: .86rem; text-align: right; }
+.test-choices { display: grid; gap: 10px; }
+.test-choices .button { min-height: 54px; justify-content: flex-start; text-align: left; overflow-wrap: anywhere; }
