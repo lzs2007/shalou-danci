@@ -1,0 +1,16 @@
+# 学习资料与算法来源
+
+[返回首页](../README.md) · [提交词条纠错](https://github.com/lzs2007/shalou-danci/issues/new?template=word.yml)
+
+| 内容 | 来源与处理 |
+| --- | --- |
+| 分级词表 | 中国教育考试网[《全国大学俄语四、六级考试大纲》](https://cet.neea.edu.cn/res/Home/2409/d159cfe5680d22de00d4e16e8646df00.pdf)（2024 年启用）附录第 46–114 页。保留原表的重复记录和同条词形。 |
+| 词义与重音 | [中文维基词典](https://zh.wiktionary.org/)、[OpenRussian](https://en.openrussian.org/) 与编辑补录。部分释义由开放词典转译。应用内列有 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 许可说明。 |
+| 双语例句 | [Tatoeba](https://tatoeba.org/) 与中文维基词典。作者和例句编号见相应词卡。部分繁体译文转为简体。Tatoeba 例句许可见 [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/)。 |
+| 词典与词频辅助数据 | [ECDICT](https://github.com/skywind3000/ECDICT) · [许可文本](https://lzs2007.github.io/shalou-danci/web/data/ECDICT-LICENSE.txt)，[FrequencyWords](https://github.com/hermitdave/FrequencyWords) · [许可文本](https://lzs2007.github.io/shalou-danci/web/data/FrequencyWords-LICENSE.txt)。 |
+| 俄语发音 | 内置单词录音由 [Piper Denis 俄语模型](https://huggingface.co/rhasspy/piper-voices/blob/main/ru/ru_RU/denis/medium/MODEL_CARD) 合成。部分发音需要设备可用的俄语语音服务。 |
+| 复测安排 | 长期调度参考 [py-fsrs](https://github.com/open-spaced-repetition/py-fsrs) 与 [Anki FSRS 说明](https://docs.ankiweb.net/deck-options.html#fsrs)。目标记忆率 90% 用于估计下一次复测间隔，个人实际表现会有所不同。 |
+
+动词接格收录常见及备考相关用法。多义词的接格可能随语境改变。发现释义、重音、搭配或例句有误时，请附上具体词形和上下文，便于核对。
+
+应用代码与第三方资料各自适用相应权利和许可。此项目由独立开发者维护，与考试机构无隶属关系。

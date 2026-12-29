@@ -1,0 +1,39 @@
+name: 功能问题
+description: 报告安装、进度、复测、发音或页面异常
+title: "[功能问题] "
+body:
+  - type: markdown
+    attributes:
+      value: 这里是公开讨论区。请勿上传进度备份、密钥、日志中的个人信息或未打码截图。遇到更新失败请先保留原应用和数据。
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 出现问题的平台
+      options:
+        - 安卓应用
+        - 手机网页
+        - 电脑网页
+        - 两端迁移
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 应用版本、系统或浏览器版本
+      placeholder: 例如 Android 14，沙漏单词 1.3.2
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 怎样重现问题？
+      placeholder: 从哪一页开始、使用哪本词书、按了哪些按钮？
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 预期与实际结果
+      description: 如有报错，请提供不含个人信息的错误文字。
+    validations:
+      required: true

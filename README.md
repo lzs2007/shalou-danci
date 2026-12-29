@@ -1,27 +1,45 @@
-# 沙漏单词
+<div align="center">
+  <img src="docs/icon.png" alt="沙漏单词" width="76">
+  <h1>沙漏单词</h1>
+  <p>公共俄语四、六级备考 · 每天学一组，用例句记单词，用复测查漏补缺</p>
+  <p><strong><a href="https://raw.githubusercontent.com/lzs2007/shalou-danci/8477532772110cbb3a1d8070786c602eebce7cbb/Shalou-Danci-1.3.2.apk">下载 Android 1.3.2</a>　·　<a href="https://lzs2007.github.io/shalou-danci/web/">打开网页版</a></strong></p>
+  <p><a href="https://github.com/lzs2007/shalou-danci/releases/latest">最新发布</a>　·　<a href="CHANGELOG.md">更新记录</a>　·　<a href="docs/GUIDE.md">安装与备份</a>　·　<a href="https://github.com/lzs2007/shalou-danci/issues/new/choose">反馈与纠错</a></p>
+</div>
 
-## 网页版
+| 今日计划 | 翻面回想 | 听音复测 |
+| :---: | :---: | :---: |
+| <img src="docs/today.png" width="245" alt="今日新词和待复习进度分开显示"> | <img src="docs/study.png" width="245" alt="重音、中文释义和双语例句"> | <img src="docs/listening.png" width="245" alt="播放俄语录音，从四个单词中选择答案"> |
 
-[打开沙漏单词网页版](https://lzs2007.github.io/shalou-danci/web/)
+上图为网页版演示记录。应用无需注册，学习进度保存在当前设备或浏览器。
 
-网页版本 1.3.0，适合手机和电脑浏览器。进度保存在当前浏览器，可导入安卓端的学习备份。
+## 开始学习
 
-## 安卓版
+| 设备 | 使用方式 |
+| --- | --- |
+| Android 7.1 及以上 | 下载上方 APK，约 74.7 MiB，含离线词库与单词发音。已有版本可直接覆盖安装。 |
+| iPhone、iPad | 用 Safari 打开[网页版](https://lzs2007.github.io/shalou-danci/web/)，从分享菜单选择「添加到主屏幕」。 |
+| 电脑与其他浏览器 | 打开网页版。空格翻面，按 1、2、3 选择认识、模糊、不认识，R 重播。 |
 
-公共俄语四、六级备考 Android 应用，支持 Android 7.1 及以上。提供四级和六级分级词书、分组背词、持久化乱序、间隔复习、动词接格、听写、拼写和错词本。学习数据保存在设备上，支持导入和导出备份。
+**升级前建议导出学习进度。** 安装遇到冲突时请保留原应用和数据，先看[升级与校验说明](docs/GUIDE.md)。GitHub 自动生成的 Source code 压缩包不能安装到手机。
 
-[下载安卓 APK](https://github.com/lzs2007/shalou-danci/releases/latest)
+## 选择词书
 
-| 当前版本 | Android 包名 | 内部版本号 |
-| --- | --- | --- |
-| 1.3.0 | `com.russtep.study` | `4` |
+| 词书 | 条目 | 适用情形 |
+| --- | ---: | --- |
+| 四级 | 4,884 | 从四级词表开始积累 |
+| 六级增补 | 1,032 | 已学四级，专攻新增词条 |
+| 六级全量 | 5,916 | 两部分一起训练，重合的学习记录沿用 |
 
-## 遗忘曲线复测
+依据中国教育考试网[《全国大学俄语四、六级考试大纲》](https://cet.neea.edu.cn/res/Home/2409/d159cfe5680d22de00d4e16e8646df00.pdf)（2024 年启用）。大纲说明中的四级词汇量为 4,856，应用按原表记录计数，保留重复记录及同条词形。通用词频排序不代表真题考频。
 
-安卓和网页版均支持复测。新词学完后第 20、60 分钟各测一次，错过的两轮会合并。答错后 10 分钟再测，长期复测由 FSRS-6 按答题情况安排。
+## 怎样复习
 
-首页「遗忘曲线复测」支持俄文选中文、听音选俄文、看中文拼俄文和混合题。希望边背边测，可以在「学习设置」打开「自动穿插复测」。两端可通过进度备份迁移复测记录。
+- **先回想再翻面**。每组可选 10、15 或 20 词。模糊和不认识的词隔几张卡再出现。组末可以单独重刷错词。
+- **按时间复测**。学完新词后第 20、60 分钟安排复测，错过两轮合并补测，答错后 10 分钟再测。长期复测参考 [FSRS-6](https://github.com/open-spaced-repetition/py-fsrs)，目标记忆率为 90%。
+- **练俄语用法**。支持隐藏重音、反向回想、听音辨词、听写、拼写和常见动词接格练习。
 
-应用源码闭源。词典、例句和音频的来源与授权见应用中的「学习设置 → 来源与版本」。
+## 版本与数据
 
-[全国大学俄语四、六级考试大纲](https://cet.neea.edu.cn/res/Home/2409/d159cfe5680d22de00d4e16e8646df00.pdf)
+1.3.2 增加了导入前校验、保存失败提示和网页连续重播保护。可查阅 [APK 校验值](checksums/android-1.3.2.sha256)、[网页文件清单](checksums/web-1.3.2.sha256)及[发布检查表](RELEASE_CHECKLIST.md)。
+
+这是独立开发的学习工具。应用源码闭源。参阅[学习资料与算法来源](docs/SOURCES.md)及应用内的来源说明。公开仓库用于版本分发和反馈，请勿在公开 Issue 中上传个人学习备份。

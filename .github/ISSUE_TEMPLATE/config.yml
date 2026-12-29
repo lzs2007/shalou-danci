@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 安装、更新与进度迁移
+    url: https://github.com/lzs2007/shalou-danci/blob/main/docs/GUIDE.md
+    about: 查看安卓覆盖安装、网页缓存更新、学习进度备份和文件校验说明。

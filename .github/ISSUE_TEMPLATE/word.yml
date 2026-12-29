@@ -1,0 +1,36 @@
+name: 词条纠错
+description: 报告释义、重音、接格、例句或发音错误
+title: "[词条纠错] "
+body:
+  - type: markdown
+    attributes:
+      value: 请尽量每条反馈只提交一个词，附上可公开核对的依据。请勿附带学习进度文件。
+  - type: dropdown
+    id: book
+    attributes:
+      label: 词书
+      options:
+        - 四级
+        - 六级增补
+        - 六级全量
+    validations:
+      required: true
+  - type: input
+    id: word
+    attributes:
+      label: 俄语词条或搭配
+      placeholder: 例如 помогать
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 当前内容与建议修改
+      description: 重音或接格问题请注明具体词形、句子或语境。
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: 参考依据（选填）
+      placeholder: 词典条目、教材页码或可公开访问的链接
