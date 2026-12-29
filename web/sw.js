@@ -1,4 +1,4 @@
-const SHELL = "shalou-web-app-v5";
+const SHELL = "shalou-web-app-v6";
 const AUDIO = "shalou-web-audio-v1";
 const scope = self.registration.scope;
 const appURLs = [
