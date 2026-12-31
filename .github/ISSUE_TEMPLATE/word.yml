@@ -26,12 +26,12 @@ body:
     id: version
     attributes:
       label: 平台与版本（选填）
-      placeholder: 例如网页版 1.4.0 或 Android 1.4.0
+      placeholder: 例如网页版 1.4.1 或 Android 1.4.1
   - type: textarea
     id: problem
     attributes:
       label: 当前内容与建议修改
-      description: 重音或接格问题请注明具体词形、句子或语境。
+      description: 请注明具体词形、句子或语境。涉及例句时，请附上 Tatoeba 编号或「自编」标记。
     validations:
       required: true
   - type: textarea
